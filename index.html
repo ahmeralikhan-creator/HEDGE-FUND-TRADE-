@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Capstone Fund — Professional Funding & Trading Platform</title>
+  <meta name="description" content="Capstone Fund — provide traders with funding, risk management, and capital allocation programs. Join funded trader programs, pass evaluation, and trade with institutional capital."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+  </head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">A.A.F</div>
+        <div>
+          <div style="font-weight:800">Asico Ally Fund</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px">Funded trader programs & capital allocation</div>
+        </div>
+      </div>
+      <nav class="nav-hidden">
+        <a href="#features">Features</a>
+        <a href="#how">How it Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+        <button class="btn" onclick="openModal('login')">Get Funded</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">Trusted by Professional Traders</div>
+          <h1>Access institutional capital. Trade your way to profits — without using your own capital.</h1>
+          <p class="lead">Capstone Fund provides risk-managed funded accounts, fast payouts, performance coaching, and low-fee programs designed for serious traders across FX, CFDs, and crypto.</p>
+          <div class="hero-cta">
+            <button class="btn" onclick="openModal('signup')">Start Evaluation</button>
+            <button class="card" onclick="scrollTo('#pricing')" style="border:0;cursor:pointer">See Pricing</button>
+          </div>
+
+          <div style="display:flex;gap:8px;margin-top:18px">
+            <div class="card" style="padding:12px">Instant payouts • 80/20 split • Live capital</div>
+            <div class="card" style="padding:12px">Multi-asset support • Real-time risk tools</div>
+          </div>
+        </div>
+
+        <aside class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+            <div style="font-weight:700">Account Snapshot</div>
+            <div style="font-size:12px;color:var(--muted)">Live • USD</div>
+          </div>
+          <div style="font-size:28px;font-weight:800;margin-bottom:6px">$120,000</div>
+          <div class="muted">Allocated capital</div>
+          <div style="height:14px;background:rgba(255,255,255,0.03);border-radius:999px;margin-top:12px;overflow:hidden">
+            <div style="width:46%;height:14px;background:linear-gradient(90deg,var(--accent),#7c3aed)"></div>
+          </div>
+          <div style="display:flex;gap:8px;margin-top:14px">
+            <div class="muted">P&L</div>
+            <div style="font-weight:700">+$6,432</div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="features">
+        <h3 style="margin-bottom:12px">Platform Highlights</h3>
+        <div class="features">
+          <div class="feature card">
+            <div style="font-weight:700">Fast Evaluation</div>
+            <div class="muted">Two-step evaluation with transparent rules and no hidden fees.</div>
+          </div>
+          <div class="feature card">
+            <div style="font-weight:700">Advanced Risk Control</div>
+            <div class="muted">Real-time monitoring, drawdown protection, and custom stop-loss automation.</div>
+          </div>
+          <div class="feature card">
+            <div style="font-weight:700">Instant Funding</div>
+            <div class="muted">Clear milestones — pass the evaluation, receive institutional capital.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="how">
+        <div style="flex:1">
+          <h3>How it works</h3>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <div>
+                <div style="font-weight:700">Sign up & choose a plan</div>
+                <div class="muted">Select an evaluation size and program terms.</div>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <div>
+                <div style="font-weight:700">Pass evaluation</div>
+                <div class="muted">Meet profit targets while staying within risk limits.</div>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <div>
+                <div style="font-weight:700">Get funded & scale</div>
+                <div class="muted">Receive live capital, withdraw profits, and level up to larger accounts.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="width:360px">
+          <div class="card">
+            <div style="font-weight:700;margin-bottom:8px">Why traders choose us</div>
+            <ul class="muted">
+              <li>Transparent rules & fast payouts</li>
+              <li>Low evaluation fees and multiple price tiers</li>
+              <li>Dedicated trader support & coaching</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing">
+        <h3 style="margin-bottom:12px">Pricing Plans</h3>
+        <div class="pricing">
+          <div class="price card">
+            <div style="font-weight:700">Starter Eval</div>
+            <div class="cost">$99</div>
+            <div class="muted">$25k funded account after pass • 60/40 split</div>
+            <div style="margin-top:12px"><button class="btn" onclick="openModal('signup')">Choose</button></div>
+          </div>
+          <div class="price card">
+            <div style="font-weight:700">Pro Eval</div>
+            <div class="cost">$249</div>
+            <div class="muted">$100k funded account after pass • 70/30 split</div>
+            <div style="margin-top:12px"><button class="btn" onclick="openModal('signup')">Choose</button></div>
+          </div>
+          <div class="price card">
+            <div style="font-weight:700">Institutional</div>
+            <div class="cost">Custom</div>
+            <div class="muted">Custom capital allocations, VIP support, API access.</div>
+            <div style="margin-top:12px"><button class="btn" onclick="scrollTo('#contact')">Contact Sales</button></div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h3 style="margin-bottom:12px">What traders say</h3>
+        <div class="testimonials">
+          <div class="testimonial card">
+            <div style="font-weight:700">Aisha K. — FX Trader</div>
+            <div class="muted">"Passed the Pro evaluation in 9 days. Payouts are fast and support helped set up risk rules."</div>
+          </div>
+          <div class="testimonial card">
+            <div style="font-weight:700">Omar R. — Crypto Trader</div>
+            <div class="muted">"Clean UI, transparent rules, and the capital scale options are excellent."</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:26px">
+        <h3>Contact & Support</h3>
+        <div class="card" style="padding:18px;margin-top:12px">
+          <form onsubmit="event.preventDefault(); alert('Thanks! We\'ll get back to you shortly.');">
+            <div class="form-row" style="margin-bottom:10px">
+              <input type="text" placeholder="Your name" required>
+              <input type="email" placeholder="Email" required>
+            </div>
+            <div style="margin-bottom:10px"><input type="text" placeholder="Subject" required></div>
+            <div style="margin-bottom:10px"><textarea rows="4" placeholder="Message"></textarea></div>
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div class="muted">Or email us at <strong>support@capstonefund.example</strong></div>
+              <button class="btn" type="submit">Send message</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> Capstone Fund — All rights reserved</div>
+      <div class="muted">Legal • Terms • Privacy</div>
+    </footer>
+  </div>
+
+  <!-- Simple modal + scripts -->
+  <div id="modal" style="position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:linear-gradient(180deg, rgba(2,6,23,0.6), rgba(2,6,23,0.8));z-index:60">
+    <div style="width:420px;max-width:92%;background:#051223;padding:20px;border-radius:12px">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+        <div id="modalTitle" style="font-weight:800">Sign up</div>
+        <button onclick="closeModal()" style="background:transparent;border:0;color:var(--muted);font-weight:700;cursor:pointer">✕</button>
+      </div>
+      <form onsubmit="event.preventDefault();alert('Account created (demo). Please integrate backend).');closeModal();">
+        <input type="email" placeholder="Email" required style="margin-bottom:8px"><br>
+        <input type="text" placeholder="Full name" required style="margin-bottom:8px"><br>
+        <div style="display:flex;gap:8px">
+          <button class="btn" type="submit">Create account</button>
+          <button type="button" class="card" onclick="closeModal()" style="border:0">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function openModal(type){
+      document.getElementById('modalTitle').textContent = type === 'signup' ? 'Create your account' : type === 'login' ? 'Login' : 'Get Funded';
+      document.getElementById('modal').style.display = 'flex';
+    }
+    function closeModal(){document.getElementById('modal').style.display = 'none'}
+    function scrollTo(id){ document.querySelector(id).scrollIntoView({behavior:'smooth'}); }
+  </script>
+</body>
+</html>
